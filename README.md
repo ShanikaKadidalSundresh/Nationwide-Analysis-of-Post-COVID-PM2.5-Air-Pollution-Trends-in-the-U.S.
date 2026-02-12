@@ -60,7 +60,7 @@ The analysis was conducted using Databricks, Apache Spark, Delta Lake, and Table
 The final curated datasets were connected to Tableau for interactive visualization.
 
 **Tableau Dashboard:**
-https://public.tableau.com/app/profile/tracy.ameyibor/viz/USAirQuality-PM2_5/Dashboard1
+[(https://public.tableau.com/app/profile/shanika.kadidal.sundresh/viz/USAirQuality-PM2_5_17709102350540/Dashboard1?publish=yes)]
 
 The dashboard includes:
 - National PM2.5 trend analysis
